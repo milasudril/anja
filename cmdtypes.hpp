@@ -49,7 +49,7 @@ namespace Alice
 			{return "`dark` | `light`";}
 
 		static constexpr const char* descriptionLongGet() noexcept
-			{return "";}
+			{return "The options should be self-explanatory";}
 		};
 
 	template<class ErrorHandler>
@@ -79,7 +79,7 @@ namespace Alice
 			{return "`fullscreen` | `windowed`";}
 
 		static constexpr const char* descriptionLongGet() noexcept
-			{return "";}
+			{return "The options should be self-explanatory";}
 		};
 
 	template<class ErrorHandler>

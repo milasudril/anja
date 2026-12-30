@@ -20,7 +20,7 @@ def write_error(*args, **kwargs):
 
 doc=string.Template('''.TH $NAME 1 $now $source "General Commands"
 .SH NAME
-$name \- $description
+$name \\- $description
 .SH SYNOPSIS
 .B $name_lowercase [options]
 .SH DESCRIPTION
@@ -29,17 +29,17 @@ $description_long
 $options
 .SH ENVIRONMENT
 .B $name
-is affected by the same environment variables as any GTK+\-3. For a complete list of these, see
+is affected by the same environment variables as any GTK+\\-3. For a complete list of these, see
 https://developer.gnome.org/gtk3/stable/gtk-running.html. $name is also affected by \\fBJACK_DEFAULT_SERVER\\fR, which sets the name of the default JACK(1) server.
 .SH BUGS
-.IP \(bu 4
-The \\fB\-\-theme\\fR option only works when the current GTK+\-3 theme supports different variants.
-.IP \(bu 4
+.IP \\(bu 4
+The \\fB\\-\\-theme\\fR option only works when the current GTK+\\-3 theme supports different variants.
+.IP \\(bu 4
 $name does not fully honour right-to-left layouts. This means that the user interface may look strange under certain locals.
 .SH SEE ALSO
-.IP \(bu 4
+.IP \\(bu 4
 \\fBjackd\\fR(1)
-.IP \(bu 4
+.IP \\(bu 4
 Anja user's guide availible at https://milasudril.github.io/anja
 ''')
 
