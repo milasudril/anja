@@ -4,7 +4,7 @@
 //@	}
 
 #ifndef ANJA_CHANNELSTRIP_HPP
-#define ANJA_CHANNELSTREP_HPP
+#define ANJA_CHANNELSTRIP_HPP
 
 #include "box.hpp"
 #include "textentry.hpp"
